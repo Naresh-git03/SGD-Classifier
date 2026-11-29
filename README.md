@@ -208,7 +208,7 @@ ax.set_title("Decision boundary (SGD Logistic) — trained on 2 features")
 ax.legend()
 plt.show()  
 */
-
+```
 ## Output:
 <img width="637" height="697" alt="Screenshot 2026-11-29 150125" src="https://github.com/user-attachments/assets/eb5dc7b3-fac3-4bc9-9399-031ab278d713" />
 
